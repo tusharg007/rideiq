@@ -1,0 +1,8 @@
+data/raw/*.csv 
+data/processed/ 
+src/models/artifacts/ 
+__pycache__/ 
+**/__pycache__/ 
+*.pyc 
+.env 
+docs/
