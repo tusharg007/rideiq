@@ -273,5 +273,3 @@ pytest tests/test_api.py -v --tb=short
 ---
 
 **Built with XGBoost · FastAPI · Streamlit · Scikit-learn · SciPy · Pandas · Python**
-```
-
